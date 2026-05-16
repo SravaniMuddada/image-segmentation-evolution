@@ -17,10 +17,10 @@ modern deep learning methods.
 ## Results at a glance
 
 ### Otsu on a uniform image — works well
-![Otsu result](results/otsu_result.png)
+![Otsu result](results/otsu_segmentation_result.png)
 
 ### Otsu on a non-uniform image — where it fails
-![Non-uniform failure](results/nonuniform_analysis.png)
+![Non-uniform failure](results/otsu_nonuniform_failure.png)
 
 ---
 
